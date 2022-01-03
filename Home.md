@@ -1,4 +1,13 @@
 Welcome to the ArduinoRotaryPhoneNumpad wiki!
 
+In this project we will use an Arduion pro micro to turn a rotary phone into a keyboard numpad.
+The pro micro is perfect for this because it already does keyboard emulation.
+
+There are two contacts on the phone that need to be monitored to determine what number was dialed. 
+The first contact is normally closed, and opens for the entire process of dialing a number.
+The second contact is normally open, and closes as the dial passes each number on the return rotation.
+
+
+<img src="https://github.com/gregsmithb/ArduinoRotaryPhoneNumpad/blob/3b8f82001e6f66eed3fa9c39e1ace6e5555561ce/images/rotary_phone.png">
 
 <img src="https://github.com/gregsmithb/ArduinoRotaryPhoneNumpad/blob/a49bbdb6d6e3c120f7e94b2100d99499c5dd3d49/images/wd_we500a-b-j-k_big.jpg">
