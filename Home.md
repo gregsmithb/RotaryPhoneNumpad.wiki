@@ -7,6 +7,11 @@ There are two contacts on the phone that need to be monitored to determine what 
 The first contact is normally closed, and opens for the entire process of dialing a number.
 The second contact is normally open, and closes as the dial passes each number on the return rotation.
 
+Here is a schematic of the connections:
+
+<img src="https://github.com/gregsmithb/RotaryPhoneNumpad/blob/b7dd2723a5871173d04520ed14a6de4518434bb7/images/rotary_phone_schematic.png">
+
+
 
 <img src="https://github.com/gregsmithb/ArduinoRotaryPhoneNumpad/blob/3b8f82001e6f66eed3fa9c39e1ace6e5555561ce/images/rotary_phone.png">
 
