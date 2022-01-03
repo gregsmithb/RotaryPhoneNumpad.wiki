@@ -1,4 +1,4 @@
-Welcome to the ArduinoRotaryPhoneNumpad wiki!
+Welcome to the RotaryPhoneNumpad wiki!
 
 In this project we will use an Arduion pro micro to turn a rotary phone into a keyboard numpad.
 The pro micro is perfect for this because it already does keyboard emulation very easily.
